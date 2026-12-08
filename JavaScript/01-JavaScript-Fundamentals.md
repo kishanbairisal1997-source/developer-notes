@@ -246,7 +246,3 @@ console.log(country);
 - Prefer `const` and `let` in modern JavaScript.
 
 ---
-
-**End of Part 01 – JavaScript Fundamentals**
-
-**Next:** Part 02 – JavaScript Operators and Expressions.
