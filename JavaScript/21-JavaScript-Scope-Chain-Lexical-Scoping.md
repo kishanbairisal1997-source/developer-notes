@@ -1,48 +1,98 @@
 # **Part 21: Scope Chain and Lexical Scoping in JavaScript**
 
-## **1. What is Scope?**
+## **1. What is Scope in JavaScript?**
 
-Scope defines where a variable or function can be accessed in JavaScript.
+**Scope** defines where a variable or function can be accessed in JavaScript.
 
 JavaScript has three main types of scope:
 
-1. **Global Scope:** Accessible throughout the program.
-2. **Function Scope:** Accessible inside the function where it is declared.
-3. **Block Scope:** Accessible inside the `{ }` block where it is declared using `let` or `const`.
+1. Global Scope
+2. Function Scope
+3. Block Scope
+
+### **Global Scope**
+
+A variable declared outside all functions and blocks has global scope.
 
 ```
-let name = "Kishan"; // Global Scope
+let name = "Kishan";
 
 function greet() {
-  let message = "Hello"; // Function Scope
+  console.log(name);
+}
 
-  if (true) {
-    let age = 29; // Block Scope
-    console.log(age);
-  }
+greet();
+```
+
+**Output:**
+
+```
+Kishan
+```
+
+The `name` variable can be accessed inside the function.
+
+### **Function Scope**
+
+Variables declared inside a function are accessible only within that function.
+
+```
+function greet() {
+  let message = "Hello Kishan";
 
   console.log(message);
 }
 
 greet();
 
-console.log(name);
+console.log(message); // Error
+```
+
+**Output:**
+
+```
+Hello Kishan
+ReferenceError
+```
+
+### **Block Scope**
+
+Variables declared using `let` and `const` inside a block `{}` are accessible only within that block.
+
+```
+if (true) {
+  let age = 29;
+  const city = "Bengaluru";
+
+  console.log(age);
+  console.log(city);
+}
+
+console.log(age); // Error
+```
+
+**Output:**
+
+```
+29
+Bengaluru
+ReferenceError
 ```
 
 ## **2. What is Lexical Scoping?**
 
-Lexical scoping means an inner function can access variables from its outer function based on where the function is written.
+**Lexical Scoping** means that a function can access variables from the scope where it was defined.
 
-**Important:** Inner functions can access outer variables, but outer functions cannot access variables declared inside inner functions.
+An inner function can access variables from its outer function, but the outer function cannot access variables declared inside the inner function.
 
 ```
-let a = "Hello Kishan";
+let a = "Hello";
 
 function first() {
-  let b = " How are you?";
+  let b = " Kishan";
 
   function second() {
-    let c = " I am fine.";
+    let c = " Welcome";
 
     console.log(a + b + c);
   }
@@ -58,53 +108,21 @@ first();
 **Output:**
 
 ```
-Hello Kishan How are you? I am fine.
-Hello Kishan How are you?
+Hello Kishan Welcome
+Hello Kishan
 ```
 
-## **3. What is Scope Chain?**
+**Explanation:**
 
-The scope chain is the process JavaScript uses to find a variable.
+- `second()` can access `a`, `b`, and `c`.
+- `first()` can access `a` and `b`.
+- `first()` cannot access `c`.
 
-When JavaScript cannot find a variable in the current scope, it searches in the outer scope.
+## **3. What is the Scope Chain?**
 
-It continues searching until it finds the variable or reaches the global scope.
+The **Scope Chain** is the process JavaScript uses to find a variable.
 
-```
-let name = "Kishan";
-
-function first() {
-  let age = 29;
-
-  function second() {
-    let city = "Bengaluru";
-
-    console.log(name);
-    console.log(age);
-    console.log(city);
-  }
-
-  second();
-}
-
-first();
-```
-
-**Output:**
-
-```
-Kishan
-29
-Bengaluru
-```
-
-JavaScript searches in this order:
-
-1. Current scope (`second`)
-2. Outer scope (`first`)
-3. Global scope
-
-## **4. Understanding Scope Chain with an Example**
+When JavaScript cannot find a variable in the current scope, it checks the outer scope. It continues checking until it finds the variable or reaches the global scope.
 
 ```
 let a = 10;
@@ -122,70 +140,168 @@ function first() {
 }
 
 first();
-
-// Output: 60
 ```
 
-JavaScript finds:
+**Output:**
 
-- `c` inside `second()`.
-- `b` inside `first()`.
-- `a` inside the global scope.
+```
+60
+```
+
+JavaScript searches for variables in this order:
+
+```
+second() Scope
+      ↓
+first() Scope
+      ↓
+Global Scope
+```
+
+If a variable is not found in any accessible scope, JavaScript throws a `ReferenceError`.
+
+## **4. Scope Chain Example**
+
+```
+let name = "Kishan";
+
+function outer() {
+  let age = 29;
+
+  function inner() {
+    let city = "Bengaluru";
+
+    console.log(name);
+    console.log(age);
+    console.log(city);
+  }
+
+  inner();
+}
+
+outer();
+```
+
+**Output:**
+
+```
+Kishan
+29
+Bengaluru
+```
+
+The inner function can access variables from all its outer scopes.
 
 ## **5. Important Rules**
 
 - Inner functions can access outer function variables.
 - Outer functions cannot access inner function variables.
-- JavaScript searches for variables through the scope chain.
-- Scope is determined by where functions are written, not where they are called.
-- Variables declared with `let` and `const` have block scope.
-- Variables declared with `var` have function scope.
+- JavaScript follows lexical scoping.
+- Variables are searched from the current scope towards the outer scope.
+- If a variable is not found, JavaScript throws a `ReferenceError`.
+- Scope is determined by where a function is written, not where it is called.
 
-## **6. Common Mistakes**
+## **6. Practice Questions**
 
-- Confusing scope chain with the call stack.
-- Thinking outer functions can access inner function variables.
-- Thinking scope depends on where a function is called.
-- Assuming `var` has block scope.
-- Forgetting that JavaScript searches outer scopes when a variable is not found locally.
+1. What is scope in JavaScript?
+2. What is the difference between global and function scope?
+3. What is block scope?
+4. What is lexical scoping?
+5. What is the scope chain?
+6. Can an inner function access its outer function variables?
+7. Can an outer function access inner function variables?
+
+### **Practice Code**
+
+Predict the output:
+
+```
+let x = 10;
+
+function first() {
+  let y = 20;
+
+  function second() {
+    let z = 30;
+
+    console.log(x + y + z);
+  }
+
+  second();
+}
+
+first();
+```
 
 ## **7. Interview Questions**
 
-1. What is scope in JavaScript?
-2. What are the three main types of scope?
-3. What is lexical scoping?
-4. What is a scope chain?
-5. Can an inner function access outer function variables?
-6. Can an outer function access inner function variables?
-7. What is the difference between function scope and block scope?
-8. Does JavaScript scope depend on where a function is declared or called?
+**Q1. What is lexical scoping?**
+
+Lexical scoping means a function can access variables based on where it is defined in the code.
+
+**Q2. What is the scope chain?**
+
+The scope chain is the mechanism JavaScript uses to find variables in the current and outer scopes.
+
+**Q3. Can an inner function access global variables?**
+
+Yes. Inner functions can access variables from their outer scopes, including global scope.
+
+**Q4. Can an outer function access inner function variables?**
+
+No. Variables declared inside an inner function are not accessible from the outer function.
 
 ## **8. Quick Revision**
 
-- Scope defines where variables can be accessed.
-- Global scope is accessible throughout the program.
-- Function scope belongs to a function.
-- Block scope belongs to a `{ }` block.
-- Lexical scoping allows inner functions to access outer variables.
-- Scope chain searches for variables from inner scope to outer scope.
-- Outer functions cannot directly access inner function variables.
+| Concept         | Meaning                                               |
+| --------------- | ----------------------------------------------------- |
+| Global Scope    | Accessible throughout the relevant global environment |
+| Function Scope  | Accessible inside the function                        |
+| Block Scope     | Accessible inside the block                           |
+| Lexical Scoping | Scope depends on where code is written                |
+| Scope Chain     | Searches for variables in outer scopes                |
 
 ## **9. Cheat Sheet**
 
-| Concept         | Remember                                |
-| --------------- | --------------------------------------- |
-| Scope           | Where variables can be accessed         |
-| Global Scope    | Accessible throughout the program       |
-| Function Scope  | Accessible inside a function            |
-| Block Scope     | Accessible inside `{ }`                 |
-| Lexical Scoping | Inner function accesses outer variables |
-| Scope Chain     | Searches variables in outer scopes      |
-| Inner Function  | Can access outer variables              |
-| Outer Function  | Cannot access inner variables           |
-| `var`           | Function scoped                         |
-| `let` / `const` | Block scoped                            |
+```
+// Global Scope
+let name = "Kishan";
 
-**One-line revision:**
+// Function Scope
+function greet() {
+  let age = 29;
+  console.log(name, age);
+}
 
-> Lexical scoping defines variable access based on where functions are written, and the scope chain helps JavaScript find variables by searching from the current scope to outer scopes.
+// Block Scope
+if (true) {
+  let city = "Bengaluru";
+}
+
+// Lexical Scoping
+let a = 10;
+
+function outer() {
+  let b = 20;
+
+  function inner() {
+    let c = 30;
+
+    console.log(a + b + c);
+  }
+
+  inner();
+}
+
+outer();
+
+// Scope Chain:
+// Inner Scope → Outer Scope → Global Scope
+```
+
+**Remember:**
+
+- Scope = Where variables can be accessed.
+- Lexical Scoping = Where a function is written determines its accessible outer scopes.
+- Scope Chain = How JavaScript searches for variables.
 
