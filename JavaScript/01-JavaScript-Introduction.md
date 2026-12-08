@@ -1,11 +1,5 @@
 # JavaScript – Part 01: Introduction & Fundamentals
 
-**Author:** Kishan Bairisal
-**Level:** Beginner
-**Category:** JavaScript
-
----
-
 ## 📚 Table of Contents
 
 1. [Introduction to JavaScript](#1-introduction-to-javascript)
@@ -731,22 +725,6 @@ displayUserDetails();
 
 ---
 
-## Next Part
-
-**Part 02: JavaScript Operators**
-
-Topics:
-
-- Arithmetic Operators
-- Assignment Operators
-- Comparison Operators
-- Logical Operators
-- Increment and Decrement
-- String Concatenation
-- Equality Operators
-- Operator Precedence
-
----
 
 **Author: Kishan Bairisal**
 **Repository:** Developer Notes
