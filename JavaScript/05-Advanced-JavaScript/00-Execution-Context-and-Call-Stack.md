@@ -1,5 +1,3 @@
-Add this file to your existing GitHub folder:
-
 **00-Execution-Context-and-Call-Stack.md**
 
 Below are your notes in a clean, attractive GitHub Markdown format, with brief explanations, memory tables, code examples and execution flow.
