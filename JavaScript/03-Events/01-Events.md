@@ -1,4 +1,4 @@
-# **Part 11: Events in JavaScript**
+# **Part 01: Events in JavaScript**
 
 ## **1. What are Events in JavaScript?**
 
