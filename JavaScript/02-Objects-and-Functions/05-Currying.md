@@ -1,4 +1,4 @@
-# **Part 23: Currying in JavaScript**
+# **Part 05: Currying in JavaScript**
 
 ## **1. What is Currying?**
 
