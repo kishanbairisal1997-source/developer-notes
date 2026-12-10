@@ -1,4 +1,4 @@
-# **Part 05: Callback Functions in JavaScript**
+# **Part 04: Callback Functions in JavaScript**
 
 ## **1. What is a Callback Function?**
 
