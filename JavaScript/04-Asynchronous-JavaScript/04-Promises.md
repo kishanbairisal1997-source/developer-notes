@@ -1,4 +1,4 @@
-# **Part 25: Promises in JavaScript**
+# **Part 04: Promises in JavaScript**
 
 A **Promise** is an object that represents the eventual success or failure of an asynchronous operation.
 

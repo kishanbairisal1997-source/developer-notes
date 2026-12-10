@@ -1,4 +1,4 @@
-# **Part 15: Event Propagation in JavaScript**
+# **Part 03: Event Propagation in JavaScript**
 
 ## **1. What is Event Propagation?**
 

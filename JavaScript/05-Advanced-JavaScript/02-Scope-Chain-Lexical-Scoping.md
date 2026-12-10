@@ -1,4 +1,4 @@
-# **Part 21: Scope Chain and Lexical Scoping in JavaScript**
+# **Part 02: Scope Chain and Lexical Scoping in JavaScript**
 
 ## **1. What is Scope in JavaScript?**
 

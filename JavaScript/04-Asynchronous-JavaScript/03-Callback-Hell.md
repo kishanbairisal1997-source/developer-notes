@@ -1,4 +1,4 @@
-# **Part 24: Callback Hell in JavaScript**
+# **Part 03: Callback Hell in JavaScript**
 
 ## **1. What is Callback Hell?**
 

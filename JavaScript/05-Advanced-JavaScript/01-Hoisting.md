@@ -1,4 +1,4 @@
-# **Part 20: Hoisting in JavaScript**
+# **Part 01: Hoisting in JavaScript**
 
 ## **1. What is Hoisting?**
 

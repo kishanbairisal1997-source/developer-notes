@@ -1,4 +1,4 @@
-**Filename:** `29-JavaScript-Modules.md`
+# **Part 04: JavaScript Modules**
 
 ## **1. What are JavaScript Modules?**
 

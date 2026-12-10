@@ -1,4 +1,4 @@
-# **Part 27: Fetch API and HTTP Requests in JavaScript**
+# **Part 01: Fetch API and HTTP Requests in JavaScript**
 
 ## **1. What is Fetch API?**
 

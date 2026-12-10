@@ -1,4 +1,4 @@
-# **Part 22: Closures in JavaScript**
+# **Part 03: Closures in JavaScript**
 
 ## **1. What is a Closure?**
 

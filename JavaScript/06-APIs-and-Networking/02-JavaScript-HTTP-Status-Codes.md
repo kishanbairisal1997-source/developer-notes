@@ -1,4 +1,4 @@
-# **Part 28: HTTP Status Codes and API Error Handling in JavaScript**
+# **Part 02: HTTP Status Codes and API Error Handling in JavaScript**
 
 ## **1. What are HTTP Status Codes?**
 

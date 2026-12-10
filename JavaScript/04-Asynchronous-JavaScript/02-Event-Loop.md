@@ -1,4 +1,4 @@
-# **Part 19: Event Loop in JavaScript**
+# **Part 02: Event Loop in JavaScript**
 
 ## **1. What is the Event Loop?**
 

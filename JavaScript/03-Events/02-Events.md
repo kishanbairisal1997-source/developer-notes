@@ -1,4 +1,4 @@
-# **Part 12: JavaScript Timing Events**
+# **Part 02: JavaScript Timing Events**
 
 ## **1. What are Timing Events?**
 

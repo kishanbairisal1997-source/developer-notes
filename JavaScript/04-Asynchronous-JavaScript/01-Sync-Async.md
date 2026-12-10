@@ -1,4 +1,4 @@
-# **Part 18: Synchronous and Asynchronous JavaScript**
+# **Part 01: Synchronous and Asynchronous JavaScript**
 
 ## **1. What is Synchronous JavaScript?**
 

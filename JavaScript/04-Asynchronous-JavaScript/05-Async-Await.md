@@ -1,4 +1,4 @@
-# **Part 26: Async and Await in JavaScript**
+# **Part 05: Async and Await in JavaScript**
 
 ## **1. What is Async/Await?**
 
