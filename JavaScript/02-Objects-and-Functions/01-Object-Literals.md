@@ -1,4 +1,4 @@
-# **Part 13: Object-Oriented JavaScript – Object Literals**
+# **Part 01: Object-Oriented JavaScript – Object Literals**
 
 ## **1. What is Object-Oriented JavaScript?**
 
