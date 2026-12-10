@@ -1,4 +1,4 @@
-# **Part 16: Higher-Order Functions (HOF) in JavaScript**
+# **Part 03: Higher-Order Functions (HOF) in JavaScript**
 
 ## **1. What is a Higher-Order Function?**
 
