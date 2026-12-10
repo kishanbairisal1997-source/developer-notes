@@ -1,4 +1,4 @@
-# **Part 14: The&#x20;**`this`**&#x20;Keyword in JavaScript**
+# **Part 02: The&#x20;**`this`**&#x20;Keyword in JavaScript**
 
 ## **1. What is&#x20;**`this`**&#x20;in JavaScript?**
 
