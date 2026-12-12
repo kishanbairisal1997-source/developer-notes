@@ -1,7 +1,3 @@
-# **Part 00: Execution Context and Call Stack**
-
-Below are your notes in a clean, attractive GitHub Markdown format, with brief explanations, memory tables, code examples and execution flow.
-
 # JavaScript – Execution Context & Call Stack
 
 ## 1. What is Execution Context?
