@@ -1,7 +1,5 @@
 # Chapter 01: Introduction to Data Structures and Algorithms (DSA)
 
-**By Kishan Bairisal**
-
 ## 1. What is DSA?
 
 DSA stands for:
