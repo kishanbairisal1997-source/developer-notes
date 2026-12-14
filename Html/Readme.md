@@ -3,16 +3,27 @@
 ## Chapter 01 – Introduction to HTML, CSS, and JavaScript
 
 ### 1. HTML (HyperText Markup Language)
-- HTML is used to create the structure of webpages.
-- It defines headings, paragraphs, images, links, tables, and forms.
+**Definition** : HTML is the standard markup language used for creating web pages.
+**Purpose** : It describes the structure of a web page by defining elements such as-
+   # Headings
+   # Paragraphs
+   # Links
+   # Images
 
 ### 2. CSS (Cascading Style Sheets)
-- CSS is used to style HTML elements.
-- It controls colors, fonts, sizes, layouts, and spacing.
+**Definition**: CSS is a stylesheet language that describes how HTML elements are displayed on screens, paper, or other media.
+**Purpose**: CSS allows you to control the visual presentation of web pages, including-
+   # Colors
+   # Fonts
+   # Text sizes
+   # Layout and spacing
 
 ### 3. JavaScript
-- JavaScript adds functionality and interactivity to webpages.
-- It handles user interactions, dynamic content, and real-time updates.
+**Definition**: JavaScript is a programming language that adds interactivity and behavior to web pages.
+**Purpose**: It enhances user experience by transforming static pages into interactive ones, enabling features such as-
+    # Dynamic content updates
+    # User interaction responses
+    # Real-time changes without refreshing the page
 
 ### 4. Simple Analogy
 
