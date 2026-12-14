@@ -12,7 +12,7 @@
    * Images
 
 ### 2. CSS (Cascading Style Sheets)
-**Definition**: CSS is a stylesheet language that describes how HTML elements are displayed on screens, paper, or other media.
+**Definition**: CSS is a stylesheet language used to style and design HTML elements on a webpage.
 
 **Purpose**: CSS allows you to control the visual presentation of web pages, including-
    * Colors
