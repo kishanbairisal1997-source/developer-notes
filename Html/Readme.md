@@ -13,6 +13,7 @@
 
 ### 2. CSS (Cascading Style Sheets)
 **Definition**: CSS is a stylesheet language that describes how HTML elements are displayed on screens, paper, or other media.
+
 **Purpose**: CSS allows you to control the visual presentation of web pages, including-
    * Colors
    * Fonts
@@ -21,6 +22,7 @@
 
 ### 3. JavaScript
 **Definition**: JavaScript is a programming language that adds interactivity and behavior to web pages.
+
 **Purpose**: It enhances user experience by transforming static pages into interactive ones, enabling features such as-
     * Dynamic content updates
     * User interaction responses
