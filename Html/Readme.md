@@ -4,6 +4,7 @@
 
 ### 1. HTML (HyperText Markup Language)
 **Definition** : HTML is the standard markup language used for creating web pages.
+
 **Purpose** : It describes the structure of a web page by defining elements such as-
    * Headings 
    * Paragraphs 
