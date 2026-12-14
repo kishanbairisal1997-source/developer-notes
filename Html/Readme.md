@@ -24,6 +24,7 @@
 **Definition**: JavaScript is a programming language that adds interactivity and behavior to web pages.
 
 **Purpose**: It enhances user experience by transforming static pages into interactive ones, enabling features such as-
+
     * Dynamic content updates
     * User interaction responses
     * Real-time changes without refreshing the page
