@@ -5,10 +5,10 @@
 ### 1. HTML (HyperText Markup Language)
 **Definition** : HTML is the standard markup language used for creating web pages.
 **Purpose** : It describes the structure of a web page by defining elements such as-
-   # Headings
-   # Paragraphs
-   # Links
-   # Images
+   * Headings 
+   * Paragraphs 
+   * Links
+   * Images
 
 ### 2. CSS (Cascading Style Sheets)
 **Definition**: CSS is a stylesheet language that describes how HTML elements are displayed on screens, paper, or other media.
