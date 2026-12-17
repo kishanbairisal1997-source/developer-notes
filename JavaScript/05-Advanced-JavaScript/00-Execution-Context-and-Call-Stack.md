@@ -326,4 +326,3 @@ A new Function Execution Context is created and pushed onto the Call Stack.
 
 ---
 
-**Author:** Kishan Bairisal
