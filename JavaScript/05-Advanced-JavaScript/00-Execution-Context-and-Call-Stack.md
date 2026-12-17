@@ -1,4 +1,4 @@
-#JavaScript – Execution Context & Call Stack
+# JavaScript – Execution Context & Call Stack
 
 ## 1. What is Execution Context?
 
