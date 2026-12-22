@@ -189,8 +189,21 @@ x = 10; // ReferenceError
 4. Silent errors are converted into errors.
 5. It can be enabled using `"use strict"` at the beginning of a script or function.
 
+## Q.9 Explain Higher-Order Functions in JavaScript.**
 
+**Ans:** Higher-Order Functions are functions that take other functions as arguments or return functions as their results.
 
+**Example:**
+
+```
+function higherOrder(fn) {
+    fn();
+}
+
+higherOrder(function() {
+    console.log("Hello World");
+});
+```
 
 
 
