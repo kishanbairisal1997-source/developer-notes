@@ -17,6 +17,26 @@ Ans: To know the type of a JavaScript variable, we can use the typeof operator.
 
 Q.3 Explain Hoisting in javascript.
 Ans: Hoisting is the default behaviour of javascript where all the variable and function declarations are moved on top.
+```
+console.log(a); // undefined
+var a = 10;
+```
+```
+greet(); // Hello World
+
+function greet() {
+    console.log("Hello World");
+}
+```
+let and const are hoisted but cannot be accessed before initialization (Temporal Dead Zone).
+```
+console.log(a); // ReferenceError
+let a = 10;
+
+console.log(b); // ReferenceError
+const b = 20;
+```
+
 
 
 
