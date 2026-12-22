@@ -356,7 +356,26 @@ outer();
 
 **Remember:** JavaScript searches from the current scope to the outer scope and finally to the global scope.
 
+## Q.14 What are Object Prototypes in JavaScript?
 
+**Interview Definition:** A prototype is an object from which another object inherits properties and methods. JavaScript uses the **prototype chain** to find properties or methods that are not available directly on an object.
+
+- Arrays inherit from `Array.prototype`.
+- Dates inherit from `Date.prototype`.
+- Plain objects inherit from `Object.prototype`.
+- The prototype chain ends when it reaches `null`.
+
+**Example:**
+```javascript
+const arr = [];
+
+arr.push(2);
+
+console.log(arr); // [2]
+console.log(Object.getPrototypeOf(arr) === Array.prototype); // true
+```
+
+Here, `push()` is inherited from `Array.prototype`, so we can use it without defining it inside `arr`.
 
 
 
