@@ -245,9 +245,43 @@ var obj2 = { name: "Akshay", getName };
 
 obj2.getName(); // Akshay
 ```
+### **Q.15 Explain&#x20;**`call()`**,&#x20;**`apply()`**, and&#x20;**`bind()`**&#x20;methods in JavaScript.**
 
-**Remember:** In a regular function, `this` depends on how the function is called, not where it is defined.
+**Ans:** These methods are used to control the value of `this` when calling a function.
 
+**1.&#x20;**`call()` – Calls a function immediately and accepts arguments separately.
+
+```
+function greet(message) {
+    return this.name + " " + message;
+}
+
+var obj = { name: "John" };
+
+greet.call(obj, "is awesome"); // John is awesome
+```
+
+**2.&#x20;**`apply()` – Similar to `call()`, but accepts arguments as an array.
+
+```
+greet.apply(obj, ["is awesome"]); // John is awesome
+```
+
+**3.&#x20;**`bind()` – Returns a new function with `this` permanently bound to the specified object.
+
+```
+var newGreet = greet.bind(obj, "is awesome");
+
+newGreet(); // John is awesome
+```
+
+**Remember:**
+
+| Method    | Purpose                                   |
+| --------- | ----------------------------------------- |
+| `call()`  | Calls immediately; arguments separately.  |
+| `apply()` | Calls immediately; arguments as an array. |
+| `bind()`  | Returns a new function to call later.     |
 
 
 
