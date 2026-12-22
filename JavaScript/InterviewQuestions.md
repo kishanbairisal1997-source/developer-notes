@@ -205,7 +205,48 @@ higherOrder(function() {
 });
 ```
 
+## Q.10 Explain the&#x20;**`this`**&#x20;keyword in JavaScript.**
 
+**Ans:** The `this` keyword refers to the object that is calling the function. Its value depends on how the function is invoked.
+
+**Example 1: Global Context**
+
+```
+function doSomething() {
+    console.log(this);
+}
+
+doSomething(); // Window object (in a browser, non-strict mode)
+```
+
+**Example 2: Object Method**
+
+```
+var obj = {
+    name: "Vivek",
+    getName: function() {
+        console.log(this.name);
+    }
+};
+
+obj.getName(); // Vivek
+```
+
+**Example 3: Different Object**
+
+```
+var obj = { name: "Vivek" };
+
+var getName = function() {
+    console.log(this.name);
+};
+
+var obj2 = { name: "Akshay", getName };
+
+obj2.getName(); // Akshay
+```
+
+**Remember:** In a regular function, `this` depends on how the function is called, not where it is defined.
 
 
 
