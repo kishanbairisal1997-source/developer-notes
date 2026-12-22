@@ -122,7 +122,7 @@ isNaN(true);    // false
 isNaN(undefined); // true
 ```
 
-### **Q.6 Explain Pass by Value and Pass by Reference.**
+## Q.6 Explain Pass by Value and Pass by Reference.**
 
 **Ans:** In JavaScript, primitive data types are passed by value and non-primitive data types are passed by reference.
 
@@ -152,6 +152,22 @@ obj.name = "Akki";
 console.log(obj2); // { name: "Akki" }
 ```
 
+## Q.7 What is an Immediately Invoked Function Expression (IIFE)?**
+
+**Ans:** An IIFE is a function that executes immediately after it is defined.
+
+**Syntax:**
+
+```
+(function () {
+    console.log("Hello Kishan");
+})();
+```
+
+**Explanation:**
+
+- First `()` converts the function into a function expression.
+- Second `()` immediately invokes (executes) the function.
 
 
 
