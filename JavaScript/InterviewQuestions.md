@@ -456,6 +456,36 @@ console.log(add(20)); // 276 (cached)
 - It is useful for expensive function calls.
 - It saves execution time but consumes extra memory.
 
+## Q.18 What is Recursion in JavaScript?
+
+**Interview Definition:** Recursion is a programming technique in which a function calls itself repeatedly until a specified condition (base case) is met.
+
+**Example:**
+```javascript
+function add(number) {
+    if (number <= 0) {
+        return 0; // Base case
+    }
+
+    return number + add(number - 1);
+}
+
+console.log(add(3)); // 6
+```
+
+**How it works:**
+```text
+add(3) = 3 + add(2)
+       = 3 + 2 + add(1)
+       = 3 + 2 + 1 + add(0)
+       = 6
+```
+
+**Remember:**
+- A recursive function calls itself.
+- Every recursive function needs a base case to stop.
+- Recursion is useful for problems that can be broken into smaller subproblems.
+
 
 
 
