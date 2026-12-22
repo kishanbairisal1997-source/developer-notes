@@ -1,30 +1,90 @@
-Q.1 WHat is javascript?
-Ans: JavaScript is a programming language that adds interactivity and behavior to web pages.
+# JavaScript Interview Questions
 
-Q.2 What are the different data types present in javascript?
-Ans: To know the type of a JavaScript variable, we can use the typeof operator.
- i. Primitive Data Type :
-     a. String : It represents a series of characters and is written with quotes (single or double). ex: var a="kishan" 
-     b. Bollean : It represents a logical entity and can have only two values : true or false. ex: var a=True , b=False
-     c. Number :  It represents a number and can be written with or without decimals. ex: var a=23, b=2.4
-     d. undefined : When a variable is declared but not assigned the default value would be undefined. ex: var a
-     e. Null : The default value of Object. ex: var a=Null, later a={...}
-     f. BigInt : It can store large integers and is represented by adding “n” to an integer literal. ex: var a=123456789012345678
-     g. Symbol : It is a new data type introduced in the ES6 version of javascript. It is used to store an anonymous and unique value. ex: var symbol= Symbol('symbol')  
-  ii. Non Primitive type: Object - Used to store collection of data.
-    a. Object: Collection of data in key value pair.  ex: var a={name:"Kishan", age:29}
-    b. Array: Collection of ordered list.  ex: var a=["Kishan", 29]
+## Q.1 What is JavaScript?
 
-Q.3 Explain Hoisting in javascript.
+**Ans:** JavaScript is a programming language that adds interactivity and behavior to web pages.
+
+---
+
+## Q.2 What are the different data types present in JavaScript?
+
+**Ans:** To know the type of a JavaScript variable, we can use the `typeof` operator.
+
+### i. Primitive Data Type
+
+**a. String:** It represents a series of characters and is written with quotes (single or double).
+
+```javascript
+var a = "kishan";
+```
+
+**b. Boolean:** It represents a logical entity and can have only two values: true or false.
+
+```javascript
+var a = True, b = False;
+```
+
+**c. Number:** It represents a number and can be written with or without decimals.
+
+```javascript
+var a = 23, b = 2.4;
+```
+
+**d. undefined:** When a variable is declared but not assigned the default value would be undefined.
+
+```javascript
+var a;
+```
+
+**e. Null:** The default value of Object.
+
+```javascript
+var a = Null, later a = {...};
+```
+
+**f. BigInt:** It can store large integers and is represented by adding “n” to an integer literal.
+
+```javascript
+var a = 123456789012345678;
+```
+
+**g. Symbol:** It is a new data type introduced in the ES6 version of JavaScript. It is used to store an anonymous and unique value.
+
+```javascript
+var symbol = Symbol('symbol');
+```
+
+### ii. Non Primitive Type
+
+**Object:** Used to store collection of data.
+
+**a. Object:** Collection of data in key value pair.
+
+```javascript
+var a = { name: "Kishan", age: 29 };
+```
+
+**b. Array:** Collection of ordered list.
+
+```javascript
+var a = ["Kishan", 29];
+```
+
+---
+
+## Q.3 Explain Hoisting in JavaScript.
+
 **Ans:** Hoisting is the default behaviour of JavaScript where all variable and function declarations are processed before code execution.
 
-**Example 1: `var` Hoisting**
+### Example 1: `var` Hoisting
+
 ```javascript
 console.log(a); // undefined
 var a = 10;
 ```
 
-**Example 2: Function Hoisting**
+### Example 2: Function Hoisting
+
 ```javascript
 greet(); // Hello World
 
@@ -33,7 +93,7 @@ function greet() {
 }
 ```
 
-**Example 3: `let` and `const` Hoisting**
+### Example 3: `let` and `const` Hoisting
 
 `let` and `const` are hoisted but cannot be accessed before initialization (Temporal Dead Zone).
 
@@ -44,7 +104,3 @@ let a = 10;
 console.log(b); // ReferenceError
 const b = 20;
 ```
-
-
-
-  
