@@ -245,7 +245,7 @@ var obj2 = { name: "Akshay", getName };
 
 obj2.getName(); // Akshay
 ```
-### **Q.11 Explain&#x20;**`call()`**,&#x20;**`apply()`**, and&#x20;**`bind()`**&#x20;methods in JavaScript.**
+## Q.11 Explain&#x20;**`call()`**,&#x20;**`apply()`**, and&#x20;**`bind()`**&#x20;methods in JavaScript.**
 
 **Ans:** These methods are used to control the value of `this` when calling a function.
 
@@ -283,7 +283,7 @@ newGreet(); // John is awesome
 | `apply()` | Calls immediately; arguments as an array. |
 | `bind()`  | Returns a new function to call later.     |
 
-### **Q.12 What is Currying in JavaScript?**
+## Q.12 What is Currying in JavaScript?**
 
 **Ans:** Currying is a technique that converts a function with multiple arguments into a sequence of functions, each taking one argument at a time.
 
@@ -305,6 +305,56 @@ add(3)(4); // Returns 7
 - Curried function: `add(a)(b)`
 
 Currying changes how a function is called, not what it does.
+
+## Q.13 Explain Scope and Scope Chain in JavaScript.**
+
+**Ans: Scope** determines where variables and functions can be accessed in JavaScript.
+
+**Types of Scope:**
+
+1. **Global Scope:** Variables declared outside functions can be accessed throughout the code.
+2. **Function Scope:** Variables declared inside a function can only be accessed within that function.
+3. **Block Scope:** Variables declared with `let` and `const` inside `{ }` can only be accessed within that block.
+
+**Example:**
+
+```
+let global = "Hello";
+
+function greet() {
+    let message = "Kishan";
+
+    console.log(global);  // Hello
+    console.log(message); // Kishan
+}
+
+greet();
+```
+
+### **What is Scope Chain?**
+
+**Ans:** Scope Chain is the process JavaScript uses to find a variable. If a variable is not found in the current scope, JavaScript searches in the outer scope until it finds the variable or reaches the global scope.
+
+**Example:**
+
+```
+let a = 10;
+
+function outer() {
+    let b = 20;
+
+    function inner() {
+        let c = 30;
+        console.log(a, b, c); // 10 20 30
+    }
+
+    inner();
+}
+
+outer();
+```
+
+**Remember:** JavaScript searches from the current scope to the outer scope and finally to the global scope.
 
 
 
