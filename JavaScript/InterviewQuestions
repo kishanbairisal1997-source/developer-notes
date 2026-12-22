@@ -1,1 +1,23 @@
 Q.1 WHat is javascript?
+Ans: JavaScript is a programming language that adds interactivity and behavior to web pages.
+
+Q.2 What are the different data types present in javascript?
+Ans: To know the type of a JavaScript variable, we can use the typeof operator.
+ i. Primitive Data Type :
+     a. String : It represents a series of characters and is written with quotes (single or double). ex: var a="kishan" 
+     b. Bollean : It represents a logical entity and can have only two values : true or false. ex: var a=True , b=False
+     c. Number :  It represents a number and can be written with or without decimals. ex: var a=23, b=2.4
+     d. undefined : When a variable is declared but not assigned the default value would be undefined. ex: var a
+     e. Null : The default value of Object. ex: var a=Null, later a={...}
+     f. BigInt : It can store large integers and is represented by adding “n” to an integer literal. ex: var a=123456789012345678
+     g. Symbol : It is a new data type introduced in the ES6 version of javascript. It is used to store an anonymous and unique value. ex: var symbol= Symbol('symbol')  
+  ii. Non Primitive type: Object - Used to store collection of data.
+    a. Object: Collection of data in key value pair.  ex: var a={name:"Kishan", age:29}
+    b. Array: Collection of ordered list.  ex: var a=["Kishan", 29]
+
+Q.3 Explain Hoisting in javascript.
+Ans: Hoisting is the default behaviour of javascript where all the variable and function declarations are moved on top.
+
+
+
+  
