@@ -399,7 +399,30 @@ processUser(greet); // Hello Kishan
 - It is executed when the receiving function calls it.
 - Callbacks are commonly used in asynchronous operations like API calls, timers, and event handling.
 
+## Q.16 What are the types of errors in JavaScript?
 
+**Interview Definition:** JavaScript errors are mainly classified into two categories: Syntax Errors and Logical Errors.
+
+1. **Syntax Error:** Occurs when code breaks JavaScript's syntax rules, preventing it from executing correctly.
+2. **Logical Error:** Occurs when the code runs without errors but produces an incorrect result due to faulty logic.
+
+**Example:**
+
+```javascript
+// Syntax Error
+console.log("Hello";
+
+// Logical Error
+let a = 10;
+let b = 5;
+
+console.log(a - b); // 5 (incorrect if addition was expected)
+```
+
+**Remember:**
+- Syntax errors are caused by incorrect code structure.
+- Logical errors are caused by incorrect logic.
+- Logical errors can be harder to identify because the code executes.
 
 
 
