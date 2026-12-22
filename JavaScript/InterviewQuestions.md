@@ -511,7 +511,68 @@ console.log(person2);
 - `this` refers to the newly created object.
 - Constructor names conventionally use PascalCase (e.g., `Person`).
 
+## 20. What are Arrow Functions?
 
+**Definition:** Arrow functions (ES6) are a shorter way to write function expressions using the `=>` syntax.
+
+### Syntax
+
+```javascript
+// Normal Function
+const add = function(a, b) {
+    return a + b;
+};
+
+// Arrow Function
+const addArrow = (a, b) => a + b;
+```
+
+### Arrow Function Rules
+
+| Case | Rule | Example |
+|---|---|---|
+| One expression | Skip `{}` and `return` | `(a, b) => a + b` |
+| One parameter | Skip `()` | `num => num * 2` |
+| No parameters | Use `()` | `() => "Hi"` |
+| Multiple statements | Use `{}` and `return` | `(a, b) => { return a + b; }` |
+| Return an object | Wrap object in `()` | `() => ({ id: 1 })` |
+
+### Difference in `this`
+
+- Normal functions have their own `this`, determined by how they are called.
+- Arrow functions do not have their own `this`; they inherit it from the surrounding scope.
+
+```javascript
+const person = {
+    name: "Kishan",
+    normal: function() {
+        return this.name;
+    },
+    arrow: () => this.name
+};
+
+person.normal(); // "Kishan"
+person.arrow();  // Outer scope's name
+```
+
+### Important Points
+
+- Introduced in ES6.
+- Cannot be used as constructors (`new`).
+- Do not have their own `this` or `arguments`.
+- Can be used as callbacks.
+- Use rest parameters (`...args`) instead of `arguments`.
+- Avoid arrow functions for object methods when you need `this` to refer to the object.
+
+**React Native Example:**
+
+```javascript
+const numbers = [1, 2, 3];
+
+const result = numbers.map(num => num * 2);
+
+console.log(result); // [2, 4, 6]
+```
 
 
 
