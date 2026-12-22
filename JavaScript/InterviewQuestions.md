@@ -486,8 +486,30 @@ add(3) = 3 + add(2)
 - Every recursive function needs a base case to stop.
 - Recursion is useful for problems that can be broken into smaller subproblems.
 
+## Q.19 What is the use of a Constructor Function in JavaScript?
 
+**Interview Definition:** A constructor function is used to create multiple objects with similar properties and methods using the `new` keyword.
 
+**Example:**
+```javascript
+function Person(name, age, gender) {
+    this.name = name;
+    this.age = age;
+    this.gender = gender;
+}
+
+const person1 = new Person("Kishan", 29, "male");
+const person2 = new Person("Rahul", 25, "male");
+
+console.log(person1);
+console.log(person2);
+```
+
+**Remember:**
+- Constructor functions act as templates for creating objects.
+- Use the `new` keyword to create objects.
+- `this` refers to the newly created object.
+- Constructor names conventionally use PascalCase (e.g., `Person`).
 
 
 
