@@ -1,7 +1,7 @@
 
 # Evolution of Artificial Intelligence (AI)
 
-![Evolution of Artificial Intelligence](./images/ai-evolution.png)
+![Evolution of Artificial Intelligence](../images/ai-evolution.png)
 
 ## Table of Contents
 
