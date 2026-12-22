@@ -169,7 +169,25 @@ console.log(obj2); // { name: "Akki" }
 - First `()` converts the function into a function expression.
 - Second `()` immediately invokes (executes) the function.
 
+## Q.8 What is Strict Mode in JavaScript?**
 
+**Ans:** Strict Mode is a feature introduced in ES5 that helps write safer JavaScript code by throwing errors for certain unsafe practices.
+
+**Syntax:**
+
+```
+"use strict";
+
+x = 10; // ReferenceError
+```
+
+**Characteristics of Strict Mode:**
+
+1. Duplicate function parameters are not allowed.
+2. Reserved keywords cannot be used as variable or function names.
+3. Undeclared variables cannot be created.
+4. Silent errors are converted into errors.
+5. It can be enabled using `"use strict"` at the beginning of a script or function.
 
 
 
