@@ -245,7 +245,7 @@ var obj2 = { name: "Akshay", getName };
 
 obj2.getName(); // Akshay
 ```
-### **Q.15 Explain&#x20;**`call()`**,&#x20;**`apply()`**, and&#x20;**`bind()`**&#x20;methods in JavaScript.**
+### **Q.11 Explain&#x20;**`call()`**,&#x20;**`apply()`**, and&#x20;**`bind()`**&#x20;methods in JavaScript.**
 
 **Ans:** These methods are used to control the value of `this` when calling a function.
 
@@ -283,7 +283,28 @@ newGreet(); // John is awesome
 | `apply()` | Calls immediately; arguments as an array. |
 | `bind()`  | Returns a new function to call later.     |
 
+### **Q.12 What is Currying in JavaScript?**
 
+**Ans:** Currying is a technique that converts a function with multiple arguments into a sequence of functions, each taking one argument at a time.
+
+**Example:**
+
+```
+function add(a) {
+    return function(b) {
+        return a + b;
+    };
+}
+
+add(3)(4); // Returns 7
+```
+
+**Remember:**
+
+- Normal function: `add(a, b)`
+- Curried function: `add(a)(b)`
+
+Currying changes how a function is called, not what it does.
 
 
 
