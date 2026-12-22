@@ -104,3 +104,53 @@ let a = 10;
 console.log(b); // ReferenceError
 const b = 20;
 ```
+## Q.4 Difference between “ == “ and “ === “ operators.
+Ans : “==” is used to compare values whereas, “ === “ is used to compare both values and types.
+
+## Q.5 What is NaN in JavaScript?**
+
+**Ans:** NaN stands for **Not-a-Number**. It indicates a value that is not a legal number.
+
+- `typeof NaN` returns `"number"`.
+- `isNaN()` checks whether a value is NaN after converting it to a number.
+
+```
+isNaN("Hello"); // true
+isNaN(345);     // false
+isNaN("1");     // false
+isNaN(true);    // false
+isNaN(undefined); // true
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
