@@ -377,6 +377,28 @@ console.log(Object.getPrototypeOf(arr) === Array.prototype); // true
 
 Here, `push()` is inherited from `Array.prototype`, so we can use it without defining it inside `arr`.
 
+## Q.15 What are Callbacks in JavaScript?
+
+**Interview Definition:** A callback is a function passed as an argument to another function and executed later when called.
+
+**Example:**
+```javascript
+function greet(name) {
+    console.log("Hello " + name);
+}
+
+function processUser(callback) {
+    callback("Kishan");
+}
+
+processUser(greet); // Hello Kishan
+```
+
+**Remember:**
+- A callback is passed as an argument to another function.
+- It is executed when the receiving function calls it.
+- Callbacks are commonly used in asynchronous operations like API calls, timers, and event handling.
+
 
 
 
