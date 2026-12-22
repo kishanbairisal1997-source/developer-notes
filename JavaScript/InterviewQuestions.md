@@ -424,7 +424,37 @@ console.log(a - b); // 5 (incorrect if addition was expected)
 - Logical errors are caused by incorrect logic.
 - Logical errors can be harder to identify because the code executes.
 
+## Q.17 What is Memoization in JavaScript?
 
+**Interview Definition:** Memoization is an optimization technique that stores the results of expensive function calls and reuses them when the same inputs occur again, avoiding repeated calculations.
+
+**Example:**
+```javascript
+function memoizedAdd() {
+    const cache = {};
+
+    return function(num) {
+        if (num in cache) {
+            console.log("Cached value");
+            return cache[num];
+        }
+
+        cache[num] = num + 256;
+        return cache[num];
+    };
+}
+
+const add = memoizedAdd();
+
+console.log(add(20)); // 276 (calculated)
+console.log(add(20)); // 276 (cached)
+```
+
+**Remember:**
+- Memoization stores previously calculated results in a cache.
+- It improves performance by avoiding repeated calculations.
+- It is useful for expensive function calls.
+- It saves execution time but consumes extra memory.
 
 
 
