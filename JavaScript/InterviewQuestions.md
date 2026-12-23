@@ -574,7 +574,11 @@ const result = numbers.map(num => num * 2);
 console.log(result); // [2, 4, 6]
 ```
 
+## Q.21 What is the difference between `var`, `let`, and `const`?
 
+- **`var`:** Used to declare variables (can be redeclared and reassigned).
+- **`let`:** Used to declare variables that can be reassigned.
+- **`const`:** Used to declare variables that cannot be reassigned.
 
 
 
