@@ -167,7 +167,55 @@ const person = createPerson("Kishan");
 
 **Remember:** Object literals are the simplest and most commonly used way to create objects in JavaScript.
 
+## Q.4 What is the use of Promises in JavaScript?
 
+**Definition:** A Promise is an object used to handle asynchronous operations in JavaScript. It represents a result that may be available now, later, or fail.
+
+### Promise States
+
+1. **Pending:** Operation is still running.
+2. **Fulfilled:** Operation completed successfully.
+3. **Rejected:** Operation failed.
+
+*Settled* means the Promise is either fulfilled or rejected.
+
+### Creating a Promise
+
+```
+const myPromise = new Promise((resolve, reject) => {
+  const success = true;
+
+  if (success) {
+    resolve("Operation successful!");
+  } else {
+    reject("Operation failed!");
+  }
+});
+```
+
+### Handling a Promise
+
+- **`then()`** – Handles the successful result.
+- **`catch()`** – Handles errors.
+- **`finally()`** – Runs whether the Promise succeeds or fails.
+
+```
+myPromise
+  .then(result => console.log(result))
+  .catch(error => console.log(error))
+  .finally(() => console.log("Completed"));
+```
+
+### Real-World Example
+
+Promises are commonly used for:
+
+- Fetching data from APIs.
+- Server requests.
+- Reading files.
+- Handling timers.
+
+**Remember:** A Promise helps handle asynchronous operations without deeply nested callbacks.
 
 
 
