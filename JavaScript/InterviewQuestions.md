@@ -580,6 +580,49 @@ console.log(result); // [2, 4, 6]
 - **`let`:** Used to declare variables that can be reassigned.
 - **`const`:** Used to declare variables that cannot be reassigned.
 
+## Q. What are Rest Parameters and the Spread Operator in JavaScript?
+
+Both **Rest Parameters** and the **Spread Operator** were introduced in ES6. They use the same `...` syntax but serve different purposes.
+
+### 1. Rest Parameter (`...`)
+
+- Collects multiple function arguments into a single array.
+- Used in function parameters.
+- Must always be the last parameter.
+
+```javascript
+function add(...numbers) {
+  return numbers.reduce((sum, num) => sum + num, 0);
+}
+
+console.log(add(10, 20, 30)); // 60
+```
+
+### 22. Spread Operator (`...`)
+
+- Expands an array or object into individual elements or properties.
+- Used to copy, merge, or pass array values to a function.
+
+```javascript
+const numbers = [10, 20, 30];
+
+console.log(...numbers); // 10 20 30
+
+const newNumbers = [...numbers, 40];
+console.log(newNumbers); // [10, 20, 30, 40]
+```
+
+### Difference Between Rest and Spread
+
+| Rest Parameter | Spread Operator |
+|---|---|
+| Collects values into an array. | Expands values from an array or object. |
+| Used in function parameters. | Used in function calls, arrays, and objects. |
+
+**Remember:**
+- **Rest:** Collects values.
+- **Spread:** Expands values.
+
 
 
 
