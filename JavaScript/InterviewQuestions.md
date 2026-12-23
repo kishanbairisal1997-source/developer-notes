@@ -623,6 +623,60 @@ console.log(newNumbers); // [10, 20, 30, 40]
 - **Rest:** Collects values.
 - **Spread:** Expands values.
 
+**Q.23 How many ways can you create an object in JavaScript?**
+
+JavaScript provides several ways to create objects. Here are six common approaches:
+
+### **1. Object Literal**
+
+```
+const person = { name: "Kishan", age: 29 };
+```
+
+### **2. Using&#x20;**`new Object()`
+
+```
+const person = new Object();
+person.name = "Kishan";
+```
+
+### **3. Using a Constructor Function**
+
+```
+function Person(name) {
+  this.name = name;
+}
+const person = new Person("Kishan");
+```
+
+### **4. Using a Class**
+
+```
+class Person {
+  constructor(name) {
+    this.name = name;
+  }
+}
+const person = new Person("Kishan");
+```
+
+### **5. Using&#x20;**`Object.create()`
+
+```
+const person = Object.create(null);
+person.name = "Kishan";
+```
+
+### **6. Using a Factory Function**
+
+```
+function createPerson(name) {
+  return { name: name };
+}
+const person = createPerson("Kishan");
+```
+
+**Remember:** Object literals are the simplest and most commonly used way to create objects in JavaScript.
 
 
 
