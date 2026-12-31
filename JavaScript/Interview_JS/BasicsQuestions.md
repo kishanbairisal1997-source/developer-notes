@@ -2,7 +2,7 @@
 
 ## Q.1 What is JavaScript?
 
-**Ans:** JavaScript is a programming language that adds interactivity and behavior to web pages.
+**Ans:** JavaScript is a synchronous single threaded programming language that adds interactivity and behavior to web pages.
 
 ---
 
